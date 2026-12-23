@@ -1,0 +1,12 @@
+[project]
+name = "logobench"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pymunk>=7.4.0",
+    "resvg-py>=0.5.0",
+    "scipy>=1.18.1",
+    "skia-python>=144.1",
+]

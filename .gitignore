@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+sprites/
+shapes.json
+results.json
+preview_*.png
